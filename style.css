@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+     background-image: linear-gradient(to left,#151415, #280b49, #084536, #2a3f05);
+    height: 90vh;
+}
+.container{
+    background-color: rgba(237, 173, 168, 0.918);
+    padding: 60px 20px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 25px rgb(194, 192, 192);
+    width: 300px;
+}
+input{
+    padding: 9px 10px;
+    border-radius: 5px;
+    border: none;
+    transition: all 1s;
+}
+input:focus{
+    color: rgb(81, 8, 81);
+    box-shadow: 0px 5px 15px rgba(208, 96, 186, 0.593);
+    font-weight: bold;
+    border: solid;
+}
+#generate{
+    background-image: linear-gradient(to left, rgb(170, 200, 70), rgb(46, 83, 13));
+     padding: 7px 12px;
+    color: white;
+    cursor: pointer;
+    border: none;
+     border-radius: 5px;
+    font-weight: bold;
+    font-size: 20px;
+    transition: all 1s;
+}
+#generate:hover{
+    background-image: linear-gradient(to left, rgb(255, 129, 177), rgb(253, 217, 120));
+  box-shadow: 0px 8px 15px gray;
+  transform: scaleY(-3px);
+}
+h1{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 27px;
+     color: rgb(86, 11, 92);
+    position: relative;
+    margin-top: -30px;
+}
